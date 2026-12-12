@@ -1,42 +1,35 @@
-# Web Development and Programming Assignment.
+# Static Web Page Development Assignment
 
-1. Create a folder in any location on your computer (eg. Desktop, Documents)
+This exercise documents the setup and local preview of a basic static web page using HTML and CSS.
 
-![The image shows the folder in the Desktop](images/images/web-dev-folder.png)
+## 1. Create a project folder
 
+Create a project directory in a convenient location, such as Documents or the Desktop.
 
- 
-2. Inside the folder, create three more folders and name them as follows: css, JavaScript, images, config.
+![Screenshot showing the project folder created on the desktop](images/images/web-dev-folder.png)
 
-`Below is the sub-config folders created inside the main folder.`
+## 2. Add the supporting folders
 
- ![The image shows the mini folder in the main folder](images/images/mini-config-folders.png)
+Inside the project directory, create folders named `css`, `javascript`, `images`, and `config`. These folders separate stylesheets, scripts, image assets, and configuration files from the HTML page.
 
+![Screenshot showing the project folders inside the main directory](images/images/mini-config-folders.png)
 
-3. Inside the main folder, create a file called "index.html"
+## 3. Create the HTML file
 
- 
- ![The image shows the file called index.html](images/images/index-html.png)
+Create an `index.html` file in the project directory.
 
+![Screenshot showing the `index.html` file in the project directory](images/images/index-html.png)
 
+## 4. Edit the page
 
- 4. Open the index.html file with your text editor e.g VS Code 
+Open `index.html` in a text editor such as Visual Studio Code and add the sample HTML markup from the exercise.
 
-     `index.html file open on my VS code`
+![Screenshot showing `index.html` open in Visual Studio Code](images/images/index-file-text-editor.png)
 
-    ![The image shows the index.html on text editor](images/images/index-file-text-editor.png)
+![Screenshot showing the HTML structure in the editor](images/images/html-copied.png)
 
+## 5. Preview the page
 
- 5. Go to the above HTML tutorial link and copy the html basic structure and paste it on the index.   html file.  
+Open `index.html` in a web browser to review the rendered page.
 
-![The image shows the basic structure of html](images/images/html-copied.png)
-
-6. Save the file and go to the main folder to double click the index.html file. This would open up your web browser to show the result of the code you have written 
-
-![The image shows the result of the index html on the web browser](images/images/web-browser.png)
-
-*** the screenshot image of each step is attached***
-
-
-
-
+![Screenshot showing the rendered HTML page in a browser](images/images/web-browser.png)
